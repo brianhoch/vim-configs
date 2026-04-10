@@ -1,3 +1,4 @@
+set nocompatible
 " Don't change these
 "------------------------------------------
 filetype off
@@ -10,7 +11,6 @@ set t_Co=256
 set ic
 set hls
 set lbr
-set nocompatible
 set nu
 set clipboard=unnamed
 set enc=utf-8
