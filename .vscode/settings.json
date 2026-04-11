@@ -1,0 +1,79 @@
+{
+  // ---------------------------------------------------------------------------
+  // vscodevim — options ported from vimrc
+  // ---------------------------------------------------------------------------
+  "vim.enable": true,
+  "vim.ignorecase": true,           // set ic
+  "vim.hlsearch": true,             // set hls
+  "vim.incsearch": true,            // set incsearch
+  "vim.useSystemClipboard": true,   // set clipboard=unnamed
+  "vim.textwidth": 72,              // set textwidth=72  (used by gq)
+
+  // vim-surround and matchit are both bundled in vscodevim
+  "vim.surround": true,             // replaces bundle/vim-surround
+  "vim.matchit": true,              // replaces macros/matchit.vim
+
+  // <C-L> clears search highlighting (mirrors vimrc nnoremap)
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<C-l>"],
+      "commands": ["editor.action.wordHighlight.trigger", ":nohlsearch"]
+    }
+  ],
+
+  // ---------------------------------------------------------------------------
+  // Editor — options ported from vimrc / gvimrc
+  // ---------------------------------------------------------------------------
+  "editor.lineNumbers": "on",              // set nu
+  "editor.insertSpaces": true,             // set expandtab
+  "editor.tabSize": 2,                     // set tabstop=2 / shiftwidth=2
+  "editor.wordWrap": "wordWrapColumn",     // set lbr
+  "editor.wordWrapColumn": 72,
+  "editor.rulers": [73],                   // set colorcolumn=+1 (textwidth+1)
+  "editor.renderWhitespace": "boundary",   // replaces BadWhitespace highlighting
+  "editor.autoIndent": "full",             // set autoindent / smartindent
+
+  // Trim trailing whitespace on save (replaces ALE trim_whitespace fixer)
+  "files.trimTrailingWhitespace": true,
+  "files.trimFinalNewlines": true,         // replaces ALE remove_trailing_lines
+  "files.insertFinalNewline": true,
+
+  // Auto-reload files changed on disk (set autoread)
+  "files.autoSave": "onFocusChange",
+
+  // ---------------------------------------------------------------------------
+  // Per-language overrides — replaces filetype-settings/ autocommands
+  // ---------------------------------------------------------------------------
+  "[python]": {
+    "editor.tabSize": 4,                   // au FileType python set ts=4 sw=4
+    "editor.insertSpaces": true,
+    "editor.rulers": [80, 81]              // match OverLength /\%81v.\+/
+  },
+  "[ruby]": {
+    "editor.tabSize": 2,                   // au FileType ruby set ts=2 sw=2
+    "editor.insertSpaces": true
+  },
+
+  // ---------------------------------------------------------------------------
+  // Spell checking — replaces "set spell spelllang=en_us"
+  // Requires the "streetsidesoftware.code-spell-checker" extension.
+  // ---------------------------------------------------------------------------
+  "cSpell.language": "en-US",
+
+  // ---------------------------------------------------------------------------
+  // Linting & formatting — replaces ALE
+  // Requires ESLint and Prettier extensions.
+  // ---------------------------------------------------------------------------
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "eslint.validate": ["javascript", "javascriptreact"]
+}

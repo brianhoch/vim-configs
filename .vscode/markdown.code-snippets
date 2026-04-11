@@ -1,0 +1,150 @@
+{
+  "Heading 1": {
+    "scope": "markdown",
+    "prefix": "h1",
+    "body": ["# ${1:${TM_SELECTED_TEXT:Heading 1}} #", "$0"],
+    "description": "Heading 1"
+  },
+  "Heading 2": {
+    "scope": "markdown",
+    "prefix": "h2",
+    "body": ["## ${1:${TM_SELECTED_TEXT:Heading 2}} ##", "$0"],
+    "description": "Heading 2"
+  },
+  "Heading 3": {
+    "scope": "markdown",
+    "prefix": "h3",
+    "body": ["### ${1:${TM_SELECTED_TEXT:Heading 3}} ###", "$0"],
+    "description": "Heading 3"
+  },
+  "Heading 4": {
+    "scope": "markdown",
+    "prefix": "h4",
+    "body": ["#### ${1:${TM_SELECTED_TEXT:Heading 4}} ####", "$0"],
+    "description": "Heading 4"
+  },
+  "Heading 5": {
+    "scope": "markdown",
+    "prefix": "h5",
+    "body": ["##### ${1:${TM_SELECTED_TEXT:Heading 5}} #####", "$0"],
+    "description": "Heading 5"
+  },
+  "Heading 6": {
+    "scope": "markdown",
+    "prefix": "h6",
+    "body": ["###### ${1:${TM_SELECTED_TEXT:Heading 6}} ######", "$0"],
+    "description": "Heading 6"
+  },
+  "Definition list": {
+    "scope": "markdown",
+    "prefix": "dl",
+    "body": ["${1:Term}", ":  ${2:Definition}", "$0"],
+    "description": "Definition list"
+  },
+  "Hyperlink: label selected": {
+    "scope": "markdown",
+    "prefix": "ln",
+    "body": ["[${1:${TM_SELECTED_TEXT:Label}}](${2:url} \"${3:title}\")$0"],
+    "description": "Hyperlink with label"
+  },
+  "Hyperlink: url selected": {
+    "scope": "markdown",
+    "prefix": "lnu",
+    "body": ["[${1:Label}](${2:${TM_SELECTED_TEXT:url}} \"${3:title}\")$0"],
+    "description": "Hyperlink with url"
+  },
+  "Image": {
+    "scope": "markdown",
+    "prefix": "img",
+    "body": ["![${1:title/caption}](${2:url} \"${3:alt text/description}\")$0"],
+    "description": "Image"
+  },
+  "Ordered list item": {
+    "scope": "markdown",
+    "prefix": "ol",
+    "body": ["1. ${0:${TM_SELECTED_TEXT:list item}}"],
+    "description": "Ordered list item"
+  },
+  "Unordered list item": {
+    "scope": "markdown",
+    "prefix": "ul",
+    "body": ["- ${0:${TM_SELECTED_TEXT:list item}}"],
+    "description": "Unordered list item"
+  },
+  "Bold": {
+    "scope": "markdown",
+    "prefix": "b",
+    "body": ["**${1:${TM_SELECTED_TEXT:bold}}**$0"],
+    "description": "Bold text"
+  },
+  "Italic": {
+    "scope": "markdown",
+    "prefix": "i",
+    "body": ["_${1:${TM_SELECTED_TEXT:italic}}_$0"],
+    "description": "Italic text"
+  },
+  "Strikethrough": {
+    "scope": "markdown",
+    "prefix": "str",
+    "body": ["~~${1:${TM_SELECTED_TEXT:strikethru}}~~$0"],
+    "description": "Strikethrough text"
+  },
+  "Blockquote": {
+    "scope": "markdown",
+    "prefix": "quot",
+    "body": ["> ${1:${TM_SELECTED_TEXT:quote}}", "$0"],
+    "description": "Blockquote"
+  },
+  "Inline code": {
+    "scope": "markdown",
+    "prefix": "cod",
+    "body": ["`${1:${TM_SELECTED_TEXT:code}}`$0"],
+    "description": "Inline code"
+  },
+  "Code block": {
+    "scope": "markdown",
+    "prefix": "code",
+    "body": [
+      "```${1:language}",
+      "${2:${TM_SELECTED_TEXT:code block}}",
+      "```",
+      "$0"
+    ],
+    "description": "Fenced code block"
+  },
+  "YAML front matter for Jekyll post": {
+    "scope": "markdown",
+    "prefix": "yjkl",
+    "body": [
+      "---",
+      "title: $1",
+      "date: ${2:$CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE}",
+      "layout: post",
+      "author: Brian",
+      "lang: ${3:en-us}",
+      "categories:",
+      "  - $4",
+      "tags:",
+      "  - $5",
+      "---",
+      "$0"
+    ],
+    "description": "YAML front matter for Jekyll post"
+  },
+  "YAML front matter for document": {
+    "scope": "markdown",
+    "prefix": "ydoc",
+    "body": [
+      "---",
+      "title: $1",
+      "date: ${2:$CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE}",
+      "author: ${3:Brian Hochhalter}",
+      "lang: ${4:en}",
+      "purpose: $5",
+      "keywords: $6",
+      "---",
+      "$0"
+    ],
+    "description": "YAML front matter for document"
+  }
+}

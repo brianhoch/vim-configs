@@ -1,0 +1,24 @@
+{
+  "recommendations": [
+    // Vim emulation — replaces running Vim directly
+    "vscodevim.vim",
+
+    // Linting — replaces ALE + eslint linter
+    "dbaeumer.vscode-eslint",
+
+    // Formatting — replaces ALE + prettier fixer
+    "esbenp.prettier-vscode",
+
+    // Git — replaces vim-fugitive
+    "eamodio.gitlens",
+
+    // Spell checking — replaces "set spell spelllang=en_us"
+    "streetsidesoftware.code-spell-checker",
+
+    // CSV — replaces csv.vim
+    "mechatroner.rainbow-csv",
+
+    // Color theme — replaces vim-colors-solarized
+    "ryanolsonx.solarized"
+  ]
+}

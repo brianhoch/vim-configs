@@ -1,0 +1,17 @@
+{
+  "ISO date": {
+    "prefix": "idat",
+    "body": ["$CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE$0"],
+    "description": "Current date: yyyy-mm-dd (ISO 8601)"
+  },
+  "Short date": {
+    "prefix": "ddat",
+    "body": ["$CURRENT_DATE $CURRENT_MONTH_NAME_SHORT $CURRENT_YEAR$0"],
+    "description": "Current date: dd Mmm yyyy"
+  },
+  "Long date": {
+    "prefix": "ldat",
+    "body": ["$CURRENT_MONTH_NAME $CURRENT_DATE, $CURRENT_YEAR$0"],
+    "description": "Long date: Month dd, yyyy"
+  }
+}
